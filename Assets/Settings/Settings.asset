@@ -23,11 +23,11 @@ MonoBehaviour:
   UseBookMoves: 1
   MaxBookPly: 10
   Book: {fileID: 4900000, guid: 9b586c00680f87c448511418b4dc74f6, type: 3}
-  PawnUpgradePieces: 1
+  PawnUpgradePieces: 0
   Diagnostics:
-    PositionsEvaluated: 212128
-    DepthReached: 5
-    EvaluationScore: -15
-    MoveValue: Bg2
-    MoveName: g1-f3
-    IsBookMove: 1
+    PositionsEvaluated: 0
+    DepthReached: 0
+    EvaluationScore: 0
+    MoveValue: 
+    MoveName: 
+    IsBookMove: 0

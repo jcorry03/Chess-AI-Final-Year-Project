@@ -91,7 +91,12 @@
                 FindBestMove(settings.Depth, 0, negativeInfinity, positiveInfinity);
 				bestMove = currentBestMove;
 				bestEval = currentBestEval;
-			}
+
+                Diagnostics.DepthReached = settings.Depth;
+                Diagnostics.MoveName = bestMove.Name;
+                Diagnostics.EvaluationScore = bestEval;
+                Diagnostics.MoveValue = PGNConverter.NotationFromMove(ChessNotationHandler.GetFENFromBoard(board), bestMove);
+            }
 
 			onSearchFinished?.Invoke(bestMove);
 
